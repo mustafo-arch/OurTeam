@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+.btn{
+    position: relative;
+    width: 150px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    font-size: 2em;
+    transition: 0.5s;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #1447e4;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    filter: drop-shadow(0 0 5px #1447e4) drop-shadow(0 0 10px #1447e4);
+    letter-spacing: 0.2em;
+    color: #fff;
+}
+
+.btn span{
+    position: absolute;
+    top: 0;
+    width : 2px;
+    height: 100%;
+    background: #1447e4;
+    pointer-events: none;
+    transition: transform 0.2s ease-in-out;
+    transform:  scaleY(0);
+    transform-origin: bottom;
+}
+
+.btn:hover span{
+    transform: scaleY(1);
+    transform-origin: top;
+}
+
+.btn span:nth-child(even)
+{
+    transform-origin: top;
+}
+
+.btn:hover span:nth-child(even)
+{
+    transform-origin: bottom;
+}
+
+.cardimg{
+    width: 400px;
+    height: 550px;
+    padding: 10px;
+    border-radius: 10px;
+    animation: cliper 5s ease-in-out infinite alternate;
+}
+@keyframes cliper{
+    0%
+    {
+        clip-path: polygon(0 0, 75% 0, 100% 80%, 100% 100%, 25% 100%, 0 20%);
+    }
+    25%{
+        clip-path: polygon(0 30%, 75% 0, 100% 0, 100% 70%, 25% 100%, 0 100%);
+    }
+    50%{
+        clip-path: polygon(0 0, 100% 0, 100% 20%, 100% 100%, 0 100%, 0 80%);
+    }
+    75%{
+        clip-path: polygon(0 0, 30% 0, 100% 25%, 100% 100%, 70% 100%, 0 75%);
+    }
+    100%{
+        clip-path: polygon(30% 0, 100% 0, 100% 20%, 70% 100%, 0 100%, 0 80%);
+    }
+}
